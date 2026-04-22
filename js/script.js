@@ -1,57 +1,31 @@
-// function gradeChecker(){
-//     let score = parseFloat(prompt("Enter your score:"));
-//     let isValid
-//     if (score >= 0 && score <= 100){
-//         isValid = true
-//     } else{
-//         isValid = false
-//     }
+//Loops - Repeated action
 
-//     if (isValid){
-//         if (score >= 70){
-//             alert("You got an A!")
-//         } else if (69 >= score && score >= 60){
-//             alert("You got a B")
-//         } else if (60 > score && score >= 50){
-//             alert("You got a C")
-//         } else if (50 > score && score >= 45){
-//             alert("You got a D")
-//         } else if (45 > score && score >= 40){
-//             alert("You got an E")
-//         } else {alert("You got an F")}
-//     } else {
-//         alert("Invalid score. Please enter a number between 0 and 100.")
-//     }
+/*
+Challenge - Print numbers 10 to 1 in your browser console
+*/
+
+// // While loop
+// let num = 10
+// while (num >= 1){
+//     console.log(num)
+//     num--
 // }
-// gradeChecker()
+// console.log(num)
 
+// //Do while loop
+// let count = 0
+// do{
+//     console.log(count)
+//     count+=2
+// } while(count <= 20)
 
-function switchGradeChecker(){
-    let score = parseFloat(prompt("Enter your score:"));
-    let isValid = (score >= 0 && score <= 100)
+// // For loop
+// for(let i = 0; i <10; i++){
+//     console.log(i)
+// }
 
-    if (isValid){ 
-        switch (true) {
-            case (score >= 70):
-                alert("You got an A!");
-                break;
-            case (score >= 60):
-                alert("You got a B");
-                break;
-            case (score >= 50):
-                alert("You got a C");
-                break;
-            case (score >= 45):
-                alert("You got a D");
-                break;
-            case (score >= 40):
-                alert("You got an E");
-                break;
-            default:
-                alert("You got an F");
-        }
-    } else {
-        alert("Invalid score. Please enter a number between 0 and 100.");
-    }
+//Challenge - Print 1-50 using the for loop
+
+for(let i = 1; i<=50; i++){
+    console.log(i)
 }
-switchGradeChecker()
