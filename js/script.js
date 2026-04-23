@@ -1,47 +1,43 @@
-//Loops - Repeated action
+//Accessing arrays
+// const name = "Constantine"
+// console.log(typeof(name))
+// console.log(name.split()) //Split converts a string into an array. By default, it splits the string by commas. If you want to split the string by a specific character, you can pass that character as an argument to the split() method. For example, if you want to split the string by spaces, you can use name.split(" ").
+// console.log(name.split(""))
 
-// // WHILE LOOP
+let sentence = "I am a girl" 
+console.log(typeof(sentence))//This is a string
+console.log("I am a girl") 
+// console.log(sentence.split())
+// console.log(sentence.split("")) 
+// console.log(sentence.split(" "))
 
-// let num = 10
-// while (num >= 1){
-//     console.log(num)
-//     num--
-// }
-// console.log(num)
+//Combining arrays and loops
+//Print an array of numbers from 1 to 50
+let num = []
+for(let i = 1; i<=50; i++){
+    num.push(i)
+}
+console.log(num)
 
-// //DO WHILE LOOP
+let numbers = []
+let i = 1
+while(i<=50){
+    numbers.push(i)
+    i++
+}
+console.log(numbers)
 
-// let count = 0
-// do{
-//     console.log(count)
-//     count+=2
-// } while(count <= 20)
+let nums = []
+let j = 1
+do{
+    nums.push(j)
+    j++
+}while(j<=50)
+console.log(nums)
 
-// // FOR LOOP
-
-// for(let i = 0; i <10; i++){
-//     console.log(i)
-// }
-
-//Challenge - Print 1-50 using the for loop
-
-// for(let i = 1; i<=50; i++){
-//     console.log(i)
-// }
-
-//ARRAYS
-//A non-primitive data type that can hold multiple values
-const myArray = ["a", "b", "c", "d", "e"] //the index is the position of a vlue in an array, it starts at 0
-console.log(myArray[3]) //accessing the value at index 3, which is "d"
-console.log(myArray[myArray.length - 1]) //accessing the last value in the array, which is "e"
-console.log(myArray)
-console.log(myArray.length) //length is a property of an array that tells us how many values are in the array
-myArray.push("f")
-console.log(myArray)
-console.log(myArray.length)
-myArray.pop() //removes the last value in the array
-console.log(myArray)
-myArray.unshift("z") //adds a value to the beginning of the array
-console.log(myArray)
-myArray.shift() //removes the first value in the array
-console.log(myArray)
+//Challenge 2 Print from 50 to 1 without changing the for loop
+let num2 = []
+for(let i= 1; i<=50; i++){
+    num2.unshift(i) //unshift adds an element to the beginning of an array
+}
+console.log(num2)
