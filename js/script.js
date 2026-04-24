@@ -1,79 +1,41 @@
-//Accessing arrays
-// const name = "Constantine"
-// console.log(typeof(name))
-// console.log(name.split()) //Split converts a string into an array. By default, it splits the string by commas. If you want to split the string by a specific character, you can pass that character as an argument to the split() method. For example, if you want to split the string by spaces, you can use name.split(" ").
-// console.log(name.split(""))
+// object
 
-// let sentence = "I am a girl" 
-// console.log(typeof(sentence))//This is a string
-// console.log("I am a girl") 
-// // console.log(sentence.split())
-// // console.log(sentence.split("")) 
-// // console.log(sentence.split(" "))
-
-// //Combining arrays and loops
-// //Print an array of numbers from 1 to 50
-// let num = []
-// for(let i = 1; i<=50; i++){
-//     num.push(i)
-// }
-// console.log(num)
-
-// let numbers = []
-// let i = 1
-// while(i<=50){
-//     numbers.push(i)
-//     i++
-// }
-// console.log(numbers)
-
-// let nums = []
-// let j = 1
-// do{
-//     nums.push(j)
-//     j++
-// }while(j<=50)
-// console.log(nums)
-
-// //Challenge 2 Print from 50 to 1 without changing the for loop
-// let num2 = []
-// for(let i= 1; i<=50; i++){
-//     num2.unshift(i) //unshift adds an element to the beginning of an array
-// }
-// console.log(num2)
-
-//Print an array containing even numbers from 0 to 100
-let evenNumbers = []
-for(let i =0; i<=100; i++){
-    if(i % 2 === 0){
-        evenNumbers.push(i)
+const student = {
+    name: "Audrey",
+    age: 24,
+    isFemale: true,
+    hobby: "reading",
+    courses: ["Javascript", "Git", "HTML", "CSS"],
+    action: function() {
+        console.log(`${this.name} enjoys ${this.hobby}`)
     }
 }
-console.log(evenNumbers)
 
-//Print an array containing numbers divisible by 7 from 0 to 100
-let div7 = []
-for(let i =0; i<=100; i++){
-    if(i % 7 === 0){
-        div7.push(i)
-    }
-}
-console.log(div7)
+let number = 25.889373
+console.log(number)
+console.log(typeof number)
+console.log(number.toFixed(2))
 
-/*Print an array of numbers from 0 to 100.
-If a number is divisible by 3, print "Fizz" instead of the number.
-If a number is divisible by 5, print "Buzz" instead of the number.
-If a number is divisible by both 3 and 5, print "FizzBuzz" instead of the number.*/ 
-let fizzBuzz = []
-for (let i = 0; i<=100; i++){
-    if(i%3===0 && i%5===0){
-        fizzBuzz.push("FizzBuzz")
-    }else if (i%3===0){
-        fizzBuzz.push("Fizz")
-    }else if (i%5===0){
-        fizzBuzz.push("Buzz")
-    }else{
-        fizzBuzz.push(i)
+//Using the Math object
+console.log(Math.ceil(number))
+console.log(Math.floor(number))
+console.log(Math.round(number))
+console.log(Math.random().toFixed(0))
+console.log(Math.round(Math.random() * 10))
+console.log(Math.random() * 10 + 1) // generates a random number between 1 and 10
+console.log(Math.floor(Math.random() * 12) + 1) // generates a random number between 1 and 12
+
+//A function that can return a random character from your name. You enter your name and it logss a random character from it.
+function randName(){
+    let name = prompt("Enter your name")
+    let isValid = !!name
+    if (isValid) {
+        let nameLength = name.length
+        let randomIndex = Math.floor(Math.random() * nameLength)
+        console.log(name[randomIndex])
+    } else {
+        console.log("Please enter a valid name")
     }
-}
-console.log(fizzBuzz)
+    
+}   
+randName()
